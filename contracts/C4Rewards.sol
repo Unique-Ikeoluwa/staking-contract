@@ -9,7 +9,6 @@ contract C4Rewards {
     address public stakingContract;
 
     mapping(address => uint256) public balanceOf;
-
     event Transfer(address indexed from, address indexed to, uint256 value);
 
     constructor() {
